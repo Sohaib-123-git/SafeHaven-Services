@@ -1,0 +1,1231 @@
+/* Home page container */
+/* Hero Slider Section */
+.hero-slider {
+  position: relative;
+  height: 100vh; /* Full screen */
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Full-page slider container */
+.slider-container {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000; /* Fallback for background */
+  overflow: hidden;
+}
+
+/* Slider images */
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 1s ease-in-out, opacity 1s ease-in-out; /* Smooth transition for image */
+  opacity: 0; /* Start hidden */
+  animation: zoomIn 5s ease-in-out forwards; /* Zoom and fade-in effect */
+}
+
+/* Active image visibility */
+.slide.active {
+  opacity: 1;
+  transform: scale(1); /* Image in normal size */
+}
+
+/* Slider text */
+.slide-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  z-index: 1;
+  padding: 0 20px;
+  animation: fadeText 2s ease-out forwards; /* Fade-in effect for text */
+}
+
+/* Text styling */
+.slide-text h1 {
+  font-size: 3rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.7); /* Enhance text readability */
+  letter-spacing: 1px;
+}
+
+/* Contact Us button */
+.contact-btn {
+  padding: 14px 35px;
+  background-color: #e64a19; /* Brand color */
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  animation: fadeUp 2s ease-out 1s forwards; /* Fade-up effect */
+}
+
+/* Hover effect for button */
+.contact-btn:hover {
+  background-color: #d43f15;
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Zoom-in effect for image transition */
+@keyframes zoomIn {
+  0% {
+      opacity: 0;
+      transform: scale(1.1); /* Start with zoom-in effect */
+  }
+  100% {
+      opacity: 1;
+      transform: scale(1); /* Final normal size */
+  }
+}
+
+/* Fade-in effect for text */
+@keyframes fadeText {
+  0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.9); /* Initial state */
+  }
+  100% {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1); /* Final state */
+  }
+}
+
+/* Fade-up effect for button */
+@keyframes fadeUp {
+  0% {
+      opacity: 0;
+      transform: translateY(20px); /* Start from below */
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0); /* Final position */
+  }
+}
+
+/* Responsive Design for smaller screens */
+
+/* For tablets and smaller screens */
+@media (max-width: 768px) {
+  .slide-text {
+      font-size: 1.5rem;
+      padding: 0 15px;
+  }
+
+  .slide-text h1 {
+      font-size: 2.5rem;
+  }
+
+  .contact-btn {
+      padding: 12px 25px;
+      font-size: 1rem;
+  }
+}
+
+/* For mobile screens */
+@media (max-width: 480px) {
+  .slide-text {
+      font-size: 1.2rem;
+      padding: 0 10px;
+  }
+
+  .slide-text h1 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+  }
+
+  .contact-btn {
+      padding: 10px 20px;
+      font-size: 1rem;
+  }
+}
+
+
+
+
+
+
+  
+
+
+
+ 
+  /* Third Block - About Us Section */
+  .about-us-block {
+    display: flex;
+    align-items: center; /* Centers the content vertically */
+    justify-content: flex-start; /* Aligns the content to the left */
+    height: 100vh; /* Full-page height */
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(to bottom, #1a202c, #2d3748); /* Sleek gradient background */
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .about-us-slider {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+  
+  .about-us-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 1.5s ease-in-out, transform 1.5s ease-in-out;
+  }
+  
+  .about-us-image.active {
+    opacity: 1;
+    transform: scale(1.05); /* Subtle zoom effect for active image */
+  }
+  
+  .about-us-text {
+    position: absolute;
+    left: 8%; /* Align text container to the left */
+    top: 25%; /* Centers the text vertically */
+    transform: translateY(-50%); /* Adjusts the position to truly center vertically */
+    width: 40%; /* Take up left 40% of the block */
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+    border-radius: 10px;
+    max-width: 500px;
+    z-index: 3;
+    opacity: 0; /* Start with text hidden */
+    animation: fadeInText 1s ease-in-out forwards;
+  }
+  
+  .about-us-text.hidden {
+    opacity: 0;
+    animation: fadeOutText 1s ease-in-out forwards;
+  }
+  
+  .about-us-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffffff;
+    transform: translateY(20px);
+    animation: slideInText 1s ease-out forwards;
+  }
+  
+  .about-us-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #d1d1d1;
+    transform: translateY(20px);
+    animation: slideInText 1.2s ease-out forwards;
+    animation-delay: 0.3s;
+  }
+  
+  /* Animations for image and text */
+  @keyframes fadeInText {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fadeOutText {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+  
+  @keyframes slideInText {
+    from {
+      transform: translateY(20px);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .about-us-text {
+      width: 80%;
+      margin-left: 5%;
+      padding: 15px;
+    }
+  
+    .about-us-text h2 {
+      font-size: 24px;
+    }
+  
+    .about-us-text p {
+      font-size: 16px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .about-us-text {
+      padding: 10px;
+    }
+  
+    .about-us-text h2 {
+      font-size: 20px;
+    }
+  
+    .about-us-text p {
+      font-size: 14px;
+    }
+  }
+  
+  .learn-more-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #00aaff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  /* Hover effect with animation */
+  .learn-more-btn:hover {
+    background-color: #0088cc;
+    transform: scale(1.1); /* Button grows slightly */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Adds shadow for depth */
+  }
+  
+  /* Focus effect to make the button stand out when focused */
+  .learn-more-btn:focus {
+    outline: none; /* Removes the default focus outline */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Adds stronger shadow when focused */
+  }
+  
+  /* Optional: Add a subtle animation on load */
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .learn-more-btn {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+  
+
+
+
+
+
+
+
+
+  /* Block 4 - Our Security Guard Services */
+.services-block {
+  padding: 80px 20px;
+  background-color:  #3e3f3f;
+  text-align: center;
+  color: #333;
+}
+
+.services-title {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ebedf0;
+  text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+.services-description {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  color: #eeeaea;
+  opacity: 0;
+  animation: fadeInText 1.8s ease-out forwards;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  animation: fadeInUp 1.8s ease-out forwards;
+  padding-bottom: 30px;
+}
+
+.service-item {
+  position: relative;
+  background-color: #aaa8a8;
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out;
+  padding: 20px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.service-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
+}
+
+.service-image {
+  position: relative;
+  border-radius: 10px;
+  height: 200px;
+  overflow: hidden;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.service-image:hover img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.service-image:hover .overlay {
+  opacity: 1;
+}
+
+.service-title {
+  font-size: 22px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 20px;
+  color: #ffffff;
+  opacity: 0;
+  animation: fadeInText 1s ease-out forwards;
+}
+
+.service-description {
+  font-size: 16px;
+  color: #eeeeee;
+  margin-top: 15px;
+  opacity: 0;
+  animation: fadeInText 1.2s ease-out forwards;
+}
+
+/* Fade-in animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInText {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .services-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-item {
+    padding: 15px;
+  }
+
+  .services-title {
+    font-size: 42px;
+  }
+
+  .services-description {
+    font-size: 16px;
+  }
+
+  .service-title {
+    font-size: 20px;
+  }
+
+  .service-description {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .services-list {
+    grid-template-columns: 1fr;
+  }
+
+  .service-item {
+    padding: 20px;
+    height: auto;
+  }
+
+  .services-title {
+    font-size: 36px;
+  }
+
+  .services-description {
+    font-size: 16px;
+  }
+
+  .service-title {
+    font-size: 18px;
+  }
+
+  .service-description {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .services-title {
+    font-size: 32px;
+  }
+
+  .services-description {
+    font-size: 14px;
+  }
+
+  .service-title {
+    font-size: 18px;
+  }
+
+  .service-description {
+    font-size: 12px;
+  }
+}
+
+
+
+
+
+
+/* Stats Block */
+/* Stats Block */
+.stats-block {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Full-page height */
+  background: url('https://img.freepik.com/free-vector/black-background-with-focus-spot-light_1017-27230.jpg?t=st=1735908890~exp=1735912490~hmac=abe1b9a7d46e677d3c636cca15fcfd3371b3a00cd4c3c990ce87dde17e57680f&w=740') no-repeat center center/cover; /* Background image */
+  padding: 3rem 1rem; /* Adjusted padding */
+  text-align: center;
+  color: #fff;
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Overlay for readability */
+.stats-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Stats Container */
+.stats-container {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem; /* Reduced gap between items */
+  flex-wrap: wrap;
+  max-width: 900px; /* Reduced container width */
+  margin: 0 auto;
+  z-index: 2;
+  animation: fadeInContainer 1.5s ease-in-out;
+}
+
+/* Stat Item */
+.stat-item {
+  background: rgba(0, 0, 0, 0); /* No background color */
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); /* Reduced box-shadow */
+  border-radius: 12px; /* Slightly reduced border-radius */
+  padding: 1.8rem 1.2rem; /* Adjusted padding */
+  flex: 1 1 130px; /* Further reduced size */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  margin: 1rem;
+  text-align: center;
+  backdrop-filter: blur(5px); /* Frosted glass effect */
+  opacity: 0.9;
+  animation: zoomIn 1s ease-in-out;
+}
+
+/* Hover effects for Stat Item */
+.stat-item:hover {
+  transform: translateY(-5px) scale(1.05); /* Reduced scale */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Stat Number */
+.stat-number {
+  font-size: 3rem; /* Increased font size */
+  font-weight: 700;
+  color: #FFD700; /* Changed to gold for a professional look */
+  margin-bottom: 0.5rem; /* Adjusted margin */
+  transition: color 0.3s ease-in-out;
+}
+
+/* Stat Label */
+.stat-label {
+  font-size: 1.1rem; /* Adjusted font size */
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 5px; /* Reduced margin */
+  transition: color 0.3s ease-in-out;
+}
+
+.stat-item:hover .stat-label {
+  color: #FF6F61; /* Changed to a professional, bright red-orange color */
+}
+
+/* Heading Specific Style */
+.stats-heading {
+  font-size: 3rem; /* Increased font size for the heading */
+  font-weight: 700;
+  color: #FFD700; /* Gold color for a professional look */
+  margin-bottom: 1rem;
+  transition: color 0.3s ease-in-out;
+}
+
+/* Optional: You can add a different style for this heading when it's hovered */
+.stats-heading:hover {
+  color: #FF6F61; /* Bright red-orange color on hover */
+}
+
+/* If it's the specific heading you mentioned (like a title or subheading), you can target it like this */
+.stats-heading.special-heading {
+  font-size: 4rem; /* Larger size for "Our Security Guard at a Glance" */
+  color: #FF6F61; /* Change the color to the bright red-orange */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .stats-heading {
+    font-size: 2.2rem; /* Increased heading size for small screens */
+  }
+
+  .stats-text {
+    font-size: 2.3rem; /* Slightly larger text on small screens */
+  }
+
+  .stat-item {
+    flex: 1 1 100%;
+    max-width: 100%;
+    padding: 1.5rem;
+  }
+
+  .stats-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Animation Keyframes */
+
+/* Fade In Animation for Stats Content */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade In Container Animation */
+@keyframes fadeInContainer {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Zoom In for Stat Item */
+@keyframes zoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Global Styles */
+*/* Global Styles */
+/* Why Choose Us Section */
+.why-choose-us {
+  background: linear-gradient(135deg, #2f3640 0%, #212f3c 100%);
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.section-title {
+  font-size: 42px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.section-title::after {
+  content: "";
+  width: 100px;
+  height: 4px;
+  background-color: #3498db;
+  display: block;
+  margin: 25px auto;
+}
+
+.section-title:hover {
+  color: #3498db;
+  transform: scale(1.05);
+}
+
+.why-choose-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  padding: 0 20px;
+  animation: fadeInUp 1.5s ease-out;
+}
+
+.why-choose-item {
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease, opacity 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.why-choose-item h3 {
+  font-size: 28px;
+  color: #07090c;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.why-choose-item p {
+  font-size: 16px;
+  color: #1f1e1e;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.why-choose-item img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.35; /* Adjusted opacity to 0.2 for a lighter background */
+  z-index: 1;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.why-choose-item:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.why-choose-item:hover img {
+  opacity: 0.6;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .why-choose-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-title {
+    font-size: 36px;
+  }
+
+  .why-choose-item {
+    padding: 30px;
+  }
+
+  .why-choose-item h3 {
+    font-size: 26px;
+  }
+
+  .why-choose-item p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-choose-content {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+
+  .why-choose-item {
+    padding: 25px;
+  }
+
+  .why-choose-item h3 {
+    font-size: 24px;
+  }
+
+  .why-choose-item p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 28px;
+  }
+
+  .why-choose-item h3 {
+    font-size: 22px;
+  }
+
+  .why-choose-item p {
+    font-size: 12px;
+  }
+}
+/* Button container style */
+.button-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Button styling */
+.btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  background-color: #3498db;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: all 0.3s ease; /* Smooth transition for hover effects */
+  position: relative;
+  display: inline-block;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Adding subtle shadow */
+}
+
+/* Button hover effect */
+.btn:hover {
+  background-color: #2980b9;
+  transform: translateY(-5px); /* Lift effect on hover */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Deeper shadow on hover */
+}
+
+/* Button focus effect */
+.btn:focus {
+  outline: none;
+  transform: translateY(-5px); /* Keep lifted even on focus */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Keep shadow on focus */
+}
+
+/* Button active (clicked) effect */
+.btn:active {
+  transform: translateY(-2px); /* Slight compression effect on click */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Reduced shadow when clicked */
+}
+
+/* Adding animation for button */
+@keyframes button-appear {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.button-container .btn {
+  animation: button-appear 0.5s ease-out forwards;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .btn {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+}
+
+/* Extra small mobile responsiveness */
+@media (max-width: 480px) {
+  .btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.contact-us {
+  background-image: url('https://img.freepik.com/free-photo/abstract-luxury-blur-dark-grey-black-gradient-used-as-background-studio-wall-display-your-pr_1258-88335.jpg?t=st=1735913951~exp=1735917551~hmac=eae5ff4c9135de005165cd1334b92cde14537cc2e86e097cf536a737f2dbacd0&w=740'); /* Replace with your own background image */
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Contact Container */
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 50px; /* Add some space from top */
+}
+
+/* Contact Header */
+.contact-header h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: fadeInTop 1s ease-out;
+}
+
+.contact-header h3 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #3498db;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+  animation: fadeInTop 1.2s ease-out;
+}
+
+/* Contact Form */
+.contact-form-container {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.5s ease-out;
+  flex: 1;
+  margin-bottom: 30px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%; /* Ensure height is contained */
+  max-height: 450px; /* Prevents overflow */
+  overflow-y: auto; /* Allows scrolling if content overflows */
+}
+
+/* Contact Form Input Styles */
+.contact-form .form-group {
+  margin-bottom: 20px;
+}
+
+.contact-form label {
+  font-size: 16px;
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.contact-form textarea {
+  height: 130px; /* Adjust height for a cleaner look */
+}
+
+/* Button Container */
+.button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #3498db;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #2980b9;
+  transform: translateY(-5px);
+}
+
+.learn-more-btn {
+  background-color: transparent;
+  color: #3498db;
+  border: 2px solid #3498db;
+  margin-left: 20px;
+}
+
+.learn-more-btn:hover {
+  background-color: #3498db;
+  color: white;
+  transform: translateY(-5px);
+}
+
+/* Map Container */
+.map-container {
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  flex: 1;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  transition: transform 0.3s ease;
+}
+
+.map-container iframe:hover {
+  transform: scale(1.05);
+}
+
+/* Animation for fading in */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation for fading in header */
+@keyframes fadeInTop {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .contact-header h2 {
+    font-size: 34px;
+  }
+
+  .contact-header h3 {
+    font-size: 24px;
+  }
+
+  .contact-form-container {
+    padding: 25px;
+  }
+
+  .btn {
+    padding: 12px 25px;
+    font-size: 16px;
+  }
+
+  .map-container iframe {
+    height: 300px;
+  }
+
+  .contact-container {
+    flex-direction: column; /* Stacks form and map vertically on smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-header h2 {
+    font-size: 28px;
+  }
+
+  .contact-header h3 {
+    font-size: 20px;
+  }
+
+  .contact-form-container {
+    padding: 20px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .map-container iframe {
+    height: 250px;
+  }
+}

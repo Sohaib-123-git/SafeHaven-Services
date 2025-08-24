@@ -1,0 +1,369 @@
+/* General Section Styling */
+.contact-section {
+    background-image: url('https://telcam.co.uk/wp-content/uploads/2024/03/Bodyguard-Image.webp');
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* Full-page coverage */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #fff;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Overlay Effect */
+.contact-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Overlay for better text visibility */
+    z-index: 0;
+}
+
+/* Animated Background Effect */
+.contact-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 150%;
+    height: 150%;
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.15), transparent);
+    transform: scale(0);
+    animation: pulse 6s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Header Styling */
+.contact-header {
+    position: relative;
+    z-index: 2;
+    max-width: 80%;
+    margin: 0 auto;
+    animation: slideDown 1.5s ease-in-out;
+}
+
+.heading {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #f9a825;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.subheading {
+    font-size: 1.5rem;
+    font-weight: 300;
+    line-height: 1.8;
+    color: #e0e0e0;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* Button Styling */
+.contact-header .button {
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    background: #f9a825;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-header .button:hover {
+    background: #d88d00;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .heading {
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+
+    .subheading {
+        font-size: 1.2rem;
+    }
+
+    .contact-header .button {
+        font-size: 0.9rem;
+        padding: 8px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .heading {
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+
+    .subheading {
+        font-size: 1rem;
+    }
+
+    .contact-header .button {
+        font-size: 0.8rem;
+        padding: 7px 20px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(0);
+        opacity: 0.5;
+    }
+    50% {
+        transform: scale(1);
+        opacity: 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* Info and Map Section */
+.info-map-section {
+    background-image: url('https://images.pexels.com/photos/1114690/pexels-photo-1114690.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px; /* Adds padding around the section */
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    border-radius: 10px; /* Slight rounded edges */
+    color: #fff;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Overlay for Section */
+.info-map-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Overlay for better text visibility */
+    z-index: 1;
+    border-radius: 10px;
+}
+
+/* Info Container */
+.info-box {
+    flex: 1;
+    z-index: 2;
+     /* Semi-transparent white background */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Slight shadow for depth */
+    color: #333;
+}
+
+.info-box h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #eef0f1; /* Highlighted title color */
+}
+
+.info-details {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-details li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    color: #e4dede; /* Neutral text color */
+}
+
+.info-details .icon {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    color: #ffffff; /* Highlight the icons with a primary color */
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px; /* Space between map and info list */
+}
+
+/* Form Container */
+.form-box {
+    flex: 1.5;
+    z-index: 2;
+    background: rgba(48, 47, 47, 0.85); /* Semi-transparent white background */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Slight shadow for depth */
+    color: #333;
+}
+
+.form-title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #f0f2f5; /* Highlighted title color */
+}
+
+.form-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between form fields */
+}
+
+.form-group-box label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #d4d1d1; /* Neutral label color */
+}
+
+.form-group-box input,
+.form-group-box textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd; /* Light border for inputs */
+    border-radius: 5px;
+    background: #f9f9f9; /* Light background for input fields */
+    font-size: 0.9rem;
+    outline: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition on focus */
+}
+
+.form-group-box input:focus,
+.form-group-box textarea:focus {
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Highlighted shadow on focus */
+    border-color: #007bff;
+}
+
+.form-group-box textarea {
+    height: 100px;
+    resize: none; /* Prevent resizing for consistent design */
+}
+
+.form-submit-button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease; /* Smooth hover effect */
+}
+
+.form-submit-button:hover {
+    background: #0056b3;
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .info-map-section {
+        flex-direction: column; /* Stack the blocks vertically on smaller screens */
+        padding: 30px 20px;
+    }
+
+    .info-box,
+    .form-box {
+        flex: 1;
+    }
+
+    .map-box iframe {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-box,
+    .form-box {
+        padding: 20px;
+    }
+
+    .map-box iframe {
+        height: 150px;
+    }
+}
+/* Add these styles to your contact.css file */
+
+.info-details {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.info-details li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #007bff; /* Change to your preferred hover color */
+}
+
+.info-details .icon {
+  margin-right: 10px;
+  font-size: 1.2rem;
+}

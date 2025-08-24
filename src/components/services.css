@@ -1,0 +1,574 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* Hero Section */
+  .hero-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    background: linear-gradient(120deg, #1a1a2e, #16213e);
+    background-size: 400% 400%;
+    animation: gradientMove 10s infinite;
+  }
+  
+  .hero-content {
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    max-width: 600px;
+    padding: 20px;
+  }
+  
+  .hero-heading {
+    font-size: 3rem;
+    font-weight: bold;
+    position: relative;
+  }
+  
+  .underline {
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #ffc107;
+    margin: 10px auto 0;
+  }
+  
+  .hero-subheading {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    color: #e0e0e0;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+    margin-top: 15px;
+    color: #d4d4d4;
+    line-height: 1.5;
+  }
+  
+  .hero-slider {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+  }
+  
+  .slider-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+  
+  .slides {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: slideAnimation 12s infinite;
+  }
+  
+  .slide {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  
+  .slide1 {
+    background-image: url('https://images.pexels.com/photos/1119152/pexels-photo-1119152.jpeg?auto=compress&cs=tinysrgb&w=600');
+  }
+  
+  .slide2 {
+    background-image: url('https://himalayasecurity.com/wp-content/uploads/2023/08/two-bodyguards-waiting-for-businessman.jpg');
+  }
+  
+  .slide3 {
+    background-image: url('https://images.pexels.com/photos/9373697/pexels-photo-9373697.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+  }
+  
+  /* Animations */
+  @keyframes slideAnimation {
+    0% {
+      transform: translateX(0);
+    }
+    33.33% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(-100%);
+    }
+    83.33% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(-200%);
+    }
+  }
+  
+  @keyframes gradientMove {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  /* Block 2 */
+  .block2-container {
+    width: 100%;
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .block2-content {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Text Section */
+  .block2-text {
+    flex: 1;
+    max-width: 600px;
+    padding: 20px;
+    opacity: 0;
+    transform: translateX(50px);
+    animation: fadeInRight 1s ease forwards;
+  }
+  
+  .block2-heading {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .block2-heading strong {
+    color: #ff7f50;
+  }
+  
+  .block2-underline {
+    width: 60px;
+    height: 4px;
+    background-color: #ff7f50;
+    margin: 10px 0;
+  }
+  
+  .block2-highlight {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .block2-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333;
+  }
+  
+  /* Image Section */
+  .block2-image {
+    flex: 1;
+    max-width: 600px;
+    padding: 20px;
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: fadeInLeft 1s ease forwards;
+  }
+  
+  .block2-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+  /* Animations */
+  @keyframes fadeInRight {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  @keyframes fadeInLeft {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+
+
+
+
+
+
+  /* Block 3 */
+  .block3-container {
+    padding: 80px 20px;
+    background: linear-gradient(120deg, #f0f8ff, #f4f4f9);
+    text-align: center;
+  }
+  
+  .block3-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #1a1a2e;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  
+  .block3-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Individual Cards */
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card-icon {
+    font-size: 2.5rem;
+    color: #ff7f50;
+    margin-bottom: 10px;
+  }
+  
+  .card-content {
+    text-align: center;
+  }
+  
+  .card-title {
+    font-size: 1.5rem;
+    color: #16213e;
+    font-weight: 600;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+  }
+  
+  .card-title:hover {
+    color: #ff7f50;
+  }
+  
+  .card-underline {
+    width: 50px;
+    height: 4px;
+    background: #ff7f50;
+    margin: 10px auto;
+  }
+  
+  .card-description {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  /* Decorative Elements */
+  .card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(120deg, #ff7f50, #ffcc70);
+    transition: width 0.3s ease;
+  }
+  
+  .card:hover::before {
+    width: 100%;
+    height: 5px;
+    top: auto;
+    bottom: 0;
+  }
+  
+  /* Animations */
+  [data-aos="fade-up"] {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  
+  [data-aos="fade-up"].aos-animate {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .block3-title {
+      font-size: 2rem;
+    }
+  
+    .card-title {
+      font-size: 1.3rem;
+    }
+  
+    .card-description {
+      font-size: 0.9rem;
+    }
+  
+    .card-icon {
+      font-size: 2rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .card-content {
+      padding: 15px;
+    }
+  
+    .card-title {
+      font-size: 1.2rem;
+    }
+  
+    .card-description {
+      font-size: 0.85rem;
+    }
+  }
+  
+
+
+
+
+
+
+
+  /* Block 4 Container */
+.block4-container {
+    padding: 80px 20px;
+    background: url('https://xpressguards.com/wp-content/uploads/2023/04/Are-Security-Guards-and-Bodyguards-Interchangable-min.jpg')
+      no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .block4-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: -1;
+  }
+  
+  /* Block 4 Header */
+  .block4-header {
+    margin-bottom: 40px;
+  }
+  
+  .block4-subtitle {
+    font-size: 1.2rem;
+    color: #ffcc70;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  
+  .block4-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  
+  .block4-description {
+    font-size: 1rem;
+    color: #ddd;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  
+  /* Block 4 Content */
+  .block4-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .block4-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .block4-item {
+    text-align: left;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .block4-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+  }
+  
+  .block4-icon {
+    font-size: 2rem;
+    color: #ffcc70;
+    margin-bottom: 10px;
+  }
+  
+  .block4-item-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  .block4-item-description {
+    font-size: 0.9rem;
+    color: #ddd;
+    line-height: 1.6;
+  }
+  
+  /* Block 4 Center Icon */
+  .block4-center-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+  }
+  
+  .center-icon {
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #ffcc70;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffcc70;
+    font-size: 3rem;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+  }
+  
+  .center-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.2);
+  }
+  
+  /* Animations */
+  [data-aos="fade-up"] {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  
+  [data-aos="fade-up"].aos-animate {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  [data-aos="zoom-in"] {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  
+  [data-aos="zoom-in"].aos-animate {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .block4-title {
+      font-size: 2rem;
+    }
+  
+    .block4-items {
+      grid-template-columns: 1fr;
+    }
+  
+    .block4-description {
+      font-size: 0.9rem;
+    }
+  
+    .block4-item-title {
+      font-size: 1rem;
+    }
+  
+    .block4-item-description {
+      font-size: 0.85rem;
+    }
+  
+    .block4-icon {
+      font-size: 1.8rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .block4-title {
+      font-size: 1.8rem;
+    }
+  
+    .block4-description {
+      font-size: 0.85rem;
+    }
+  
+    .block4-item-title {
+      font-size: 0.9rem;
+    }
+  
+    .block4-icon {
+      font-size: 1.5rem;
+    }
+  
+    .center-icon {
+      width: 80px;
+      height: 80px;
+      font-size: 2.5rem;
+    }
+  }
+  

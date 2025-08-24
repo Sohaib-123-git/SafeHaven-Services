@@ -1,0 +1,617 @@
+/* Main Container */
+.about-container {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  /* Hero Section */
+  .about-hero {
+    position: relative;
+    height: 100vh;
+    background: url('https://images.pexels.com/photos/430208/pexels-photo-430208.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1')
+      center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+  }
+  
+  .about-overlay {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 16px;
+    animation: fadeIn 1.5s ease-in-out;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  }
+  
+  .about-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    animation: slideInDown 1.5s ease-in-out;
+  }
+  
+  .about-subtitle {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  /* Wave Design */
+  .about-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    z-index: 1;
+    overflow: hidden;
+    line-height: 0;
+  }
+  
+  .about-wave svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 100%;
+    animation: waveMove 8s linear infinite;
+  }
+  
+  .about-wave .wave-back {
+    animation-delay: 0s;
+    opacity: 0.4;
+  }
+  
+  .about-wave .wave-mid {
+    animation-delay: 2s;
+    opacity: 0.6;
+  }
+  
+  .about-wave .wave-front {
+    animation-delay: 4s;
+    opacity: 1;
+  }
+  
+  /* Content Section */
+  .about-content {
+    padding: 60px 30px;
+    background: #f7faff;
+    text-align: center;
+    animation: slideInUp 1.8s ease-in-out;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    margin-top: -80px; /* Lift content slightly above wave */
+    position: relative;
+    z-index: 2;
+  }
+  
+  .about-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+    text-transform: uppercase;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  .about-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    line-height: 1.8;
+    color: #555;
+  }
+  
+  .about-content ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .about-content ul li {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #333;
+    position: relative;
+    padding-left: 35px;
+    animation: fadeIn 2.5s ease-in-out;
+  }
+  
+  .about-content ul li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: #1e3a8a;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideInUp {
+    from {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes waveMove {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .about-title {
+      font-size: 2.8rem;
+    }
+  
+    .about-subtitle {
+      font-size: 1.4rem;
+    }
+  
+    .about-content {
+      padding: 40px 20px;
+    }
+  
+    .about-content h2 {
+      font-size: 2rem;
+    }
+  
+    .about-content p {
+      font-size: 1rem;
+    }
+  
+    .about-content ul li {
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .about-title {
+      font-size: 2.4rem;
+    }
+  
+    .about-subtitle {
+      font-size: 1.2rem;
+    }
+  
+    .about-content h2 {
+      font-size: 1.8rem;
+    }
+  
+    .about-content p {
+      font-size: 0.9rem;
+    }
+  }
+  
+
+
+
+
+
+
+
+
+
+  /* About Section Styling */
+  /* About Section Styling */
+/* About Section Styling */
+/* About Section Styling */
+/* About Section Styling */
+/* About Section Styling */
+.about-section {
+    background: linear-gradient(135deg, #f3f4f6, #e5e7eb); /* Light, neutral gradient */
+    color: #333;
+    padding: 100px 20px; /* Increased padding for better spacing */
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .about-heading {
+    font-size: 3.5rem;
+    margin-bottom: 80px; /* Added more space below the heading */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #333;
+    animation: fadeInScale 1s ease-in-out;
+    position: relative;
+  }
+  
+  .about-heading::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #1e90ff;
+    margin: 10px auto 0;
+    animation: slideIn 1s ease-in-out;
+  }
+  
+  .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    animation: fadeInSlideUp 1.5s ease-in-out;
+  }
+  
+  .about-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    max-width: 1000px;
+    width: 100%;
+  }
+  
+  .about-card:nth-child(odd) {
+    flex-direction: row;
+  }
+  
+  .about-card:nth-child(even) {
+    flex-direction: row-reverse; /* Ensures image is on the right and text on the left for even cards */
+  }
+  
+  .about-image {
+    width: 50%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    animation: zoomInBounce 1.2s ease-in-out;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .about-text {
+    width: 50%;
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #000; /* Changed text color to black */
+    text-align: left;
+    animation: fadeInText 1.5s ease-in-out;
+  }
+  
+  .about-text p {
+    margin: 0 0 20px 0;
+  }
+  
+  .about-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1e90ff; /* Title color */
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .about-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .about-list li {
+    font-size: 1.2rem;
+    margin-bottom: 20px; /* Increased gap between points */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .about-list li svg {
+    color: #1e90ff;
+    font-size: 1.5rem;
+  }
+  
+  /* Animations */
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes slideIn {
+    from {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fadeInSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes zoomInBounce {
+    0% {
+      opacity: 0;
+      transform: scale(0.8);
+    }
+    50% {
+      transform: scale(1.2);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes fadeInText {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .about-content {
+      flex-direction: column;
+      gap: 30px;
+    }
+  
+    .about-card {
+      flex-direction: column;
+    }
+  
+    .about-image {
+      width: 100%;
+    }
+  
+    .about-text {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .about-list li {
+      margin-bottom: 15px; /* Adjusted gap for smaller screens */
+    }
+  
+    .about-heading {
+      font-size: 2.5rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .about-heading {
+      font-size: 2rem;
+    }
+  
+    .about-text {
+      font-size: 1rem;
+    }
+  
+    .about-list li {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+  
+    .about-list li svg {
+      font-size: 1.2rem;
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+  /* Slider Section */
+  .about-slider {
+    background: linear-gradient(135deg, #f9fafb, #e5e7eb); /* Light gradient background */
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .slider-heading {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    animation: fadeInScale 1s ease-in-out;
+  }
+  
+  /* Swiper Container */
+  .swiper-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  
+  /* Slider Content */
+  .slider-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: left;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    background: #fff; /* Card background */
+    animation: slideUp 1s ease-in-out;
+    height: 400px; /* Set consistent height for all containers */
+  }
+  
+  /* Slider Image */
+  .slider-image img {
+    width: 100%;
+    max-width: 400px; /* Consistent width for all images */
+    height: 100%; /* Ensures images fill the container height */
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    animation: zoomIn 1.2s ease-in-out;
+  }
+  
+  /* Slider Text */
+  .slider-text {
+    max-width: 600px;
+    flex: 1;
+    height: 100%; /* Match height of image for consistency */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Align text vertically */
+  }
+  
+  .slider-title {
+    font-size: 1.8rem;
+    color: #1e90ff;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .slider-text p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #555;
+    animation: fadeInText 1.5s ease-in-out;
+  }
+  
+  /* Animations */
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes zoomIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.8);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes fadeInText {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .slider-content {
+      flex-direction: column;
+      height: auto; /* Adjust height for smaller screens */
+      gap: 20px;
+    }
+  
+    .slider-image img {
+      max-width: 100%;
+      height: 200px; /* Adjust height for smaller screens */
+    }
+  
+    .slider-title {
+      font-size: 1.5rem;
+    }
+  
+    .slider-text p {
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .slider-heading {
+      font-size: 2rem;
+    }
+  
+    .slider-title {
+      font-size: 1.3rem;
+    }
+  
+    .slider-text p {
+      font-size: 0.9rem;
+    }
+  }
+  
